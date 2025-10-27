@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://dnwx8sgtjpya7"]
+
+[ext_resource type="Script" uid="uid://buc77crkbjbi6" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://cfgl6j11c75xj" path="res://asset_karakter/frame_prolog.png" id="2_7vrkn"]
+[ext_resource type="AudioStream" uid="uid://c481qbueh60ve" path="res://medieval-happy-music-412745.mp3" id="3_fu7sn"]
+
+[node name="Main Menu" type="Node2D"]
+position = Vector2(-1, 5)
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(576.5, 316.5)
+scale = Vector2(2.40625, 2.3814816)
+texture = ExtResource("2_7vrkn")
+
+[node name="Title" type="Label" parent="."]
+offset_left = 263.0
+offset_top = 83.0
+offset_right = 950.0
+offset_bottom = 402.0
+theme_override_font_sizes/font_size = 50
+text = "The Legend Of Nusantara"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="StartButton" type="Button" parent="."]
+offset_left = 300.0
+offset_top = 395.0
+offset_right = 845.0
+offset_bottom = 477.0
+text = "Main"
+
+[node name="ExitButton" type="Button" parent="."]
+offset_left = 299.0
+offset_top = 512.0
+offset_right = 843.0
+offset_bottom = 589.0
+text = "Keluar"
+
+[node name="BGM" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_fu7sn")

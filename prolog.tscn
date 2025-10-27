@@ -1,5 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://bouy8u0s17lnm"]
+[gd_scene load_steps=6 format=3 uid="uid://bouy8u0s17lnm"]
 
+[ext_resource type="Script" uid="uid://cxwtiwdhhc036" path="res://prolog.gd" id="1_duwjn"]
 [ext_resource type="Texture2D" uid="uid://dgwltkp8aolip" path="res://asset_karakter/grass.png" id="1_kf425"]
 [ext_resource type="Texture2D" uid="uid://cfgl6j11c75xj" path="res://asset_karakter/frame_prolog.png" id="2_duwjn"]
 
@@ -11,6 +12,7 @@ texture = ExtResource("1_kf425")
 sources/0 = SubResource("TileSetAtlasSource_l1wua")
 
 [node name="Prolog" type="Node2D"]
+script = ExtResource("1_duwjn")
 
 [node name="karakter" type="TileMapLayer" parent="."]
 
